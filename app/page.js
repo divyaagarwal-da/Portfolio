@@ -8,6 +8,11 @@ export default function Home() {
   return (
     <div className="flex flex-row p-4 bg-black text-white">
       <div className="w-1/4 min-h-screen rounded-lg border-zinc-600 border-1 shadow-2xl bg-zinc-900 m-4 p-8">
+       <div className="bg-zinc-900 rounded-3xl p-8 flex flex-col items-center text-center w-72">
+      <div className="relative w-32 h-32 rounded-3xl overflow-hidden bg-zinc-800 shadow-lg shadow-black/40">
+        <Image src="./image.jpg" alt={name} fill className="object-cover"/>hgdj
+      </div>
+      </div>
         <h1 className="text-xl justify-center text-center font-bold p-2">
           Divya Kumari Agarwal
         </h1>
