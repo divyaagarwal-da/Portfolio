@@ -1,3 +1,5 @@
+"use client";
+
 import {  } from "lucide-react";
 import { BsBook, BsFileArrowDown } from "react-icons/bs";
 
@@ -52,6 +54,11 @@ export default function Resume(){
                         </div>
                     </div>
 
+                    <div className="flex flex-col items-center justify-center w-full">
+                        <a href="/resume.pdf" target="_blank" rel="noopener noreferrer">
+                            <button className="bg-amber-400 text-black font-bold px-4 py-2 rounded-lg shadow shadow-yellow-500 mt-4">Download Resume</button>
+                        </a>
+                    </div>
                 </div>
             </div>
         </div>

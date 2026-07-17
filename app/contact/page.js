@@ -1,3 +1,5 @@
+"use client";
+
 export default function Contact() {
     return (
         <div className="w-full min-h-screen bg-black text-white p-8">
@@ -10,14 +12,14 @@ export default function Contact() {
                     className="rounded-lg my-4"
                     ></iframe>
                 </div>
-                <div className="flex flex-col w-full p-8 shadow shadow-amber-100 rounded-lg">
+                <div className="flex flex-col w-full p-8 shadow shadow-amber-100 rounded-lg justify-center items-center">
                     <h3 className="text-xl font-bold mb-4">Contact Form</h3>
-                    <div className="flex flex-row gap-6">
+                    <div className="w-full flex flex-row gap-6">
                     <input type="text" placeholder="Name" className="w-full p-2 my-2 rounded-lg bg-zinc-800 border-1 border-zinc-700" />
                     <input type="email" placeholder="Email" className="w-full p-2 my-2 rounded-lg bg-zinc-800 border-1 border-zinc-700" />
                     </div>
                     <textarea placeholder="Message" className="w-full p-2 my-2 rounded-lg bg-zinc-800 border-1 border-zinc-700 h-40"></textarea>
-                    <button className=" bg-blue-900 text-white p-2 rounded-lg my-2 hover:bg-cyan-600">Send</button>
+                    <button className="w-3/12 bg-blue-900 text-white p-2 rounded-lg my-2 hover:bg-cyan-600">Send</button>
                 </div>
             </div>
         </div>
